@@ -1,0 +1,19 @@
+[
+  {
+    "title": "Kurs",
+    "description": "Ausbildung zum Funkamateur",
+    "icon": "icon-lightbulb_outline",
+    "link": "https://kurs-graz.at"
+  },
+  {
+    "title": "Mitglied werden",
+    "description": "ist ganz leicht",
+    "icon": "icon-sphere",
+    "link": "join"  },
+  {
+    "title": "Clubabend",
+    "description": "Am 2. Donnerstag im Monat",
+    "icon": "icon-person",
+    "link": "about/clubabend"
+  }
+]
